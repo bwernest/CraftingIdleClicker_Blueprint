@@ -1,0 +1,15 @@
+[project]
+authors = ["bwernest <ernest.laprelleboucher@gmail.com>"]
+channels = ["conda-forge"]
+description = "Add a short description here"
+name = "CraftingIdleClicker_Blueprint"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[dependencies]
+python = "*"
+numpy = "*"
+
+[tasks]
+go = "python main.py"
+test = "pytest tests/"
